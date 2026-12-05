@@ -63,3 +63,4 @@ and this project is currently on alpha so feel free to post issues, modify and c
 tenchi is a lighter version of coreutils, made by one person, although it's not just as a hobby project, but also to tell his perspective on what coreutils should do.
 
 did you read the entire thing? me? nah 😛
+also fun fact, the guy who made this readme doesn't know how to add punctuation right.
