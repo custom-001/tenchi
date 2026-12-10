@@ -1,0 +1,36 @@
+{
+  "layer": "bottom",
+
+  "height": 32,
+
+  "modules-left": [
+    "hyprland/window"
+  ],
+  "modules-center": [
+    "hyprland/workspaces",
+    "clock"
+  ],
+  "modules-right": [
+    "tray"
+  ],
+
+  "hyprland/window": {
+    "format": "{class} {title} ",
+    "fallback": "...",
+
+    "max-length": 20
+  },
+
+  "hyprland/workspaces": {
+    "format": "{icon}",
+
+    "persistent-workspaces": {
+      "*": 5
+    },
+
+    "format-icons": {
+      "active": "◉",
+      "default": "○"
+    }
+  }
+}

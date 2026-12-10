@@ -1,0 +1,70 @@
+* {
+  font-family: "Iosevka Nerd Font";
+}
+
+window#waybar {
+  background: #100000;
+}
+
+#window {
+  margin-top: 4px;
+  margin-bottom: 4px;
+  margin-left: 16px;
+  padding: 0 16px;
+
+  font-size: 15pt;
+  font-weight: bold;
+
+  background: #200000;
+  color: #ff5555;
+
+  border-radius: 9999px;
+}
+
+#workspaces {
+  margin-top: 4px;
+  margin-bottom: 4px;
+  padding: 0 16px;
+
+  font-size: 21pt;
+
+  background: #200000;
+
+  border-radius: 9999px;
+}
+
+#workspaces button {
+  border-radius: 9999px;
+  border: none;
+
+  color: #ff5555;
+}
+
+#workspaces button.active {
+  margin-top: 8px;
+  margin-bottom: 8px;
+
+  background: #ff5555;
+  color: #200000;
+}
+
+#workspaces button.workspace-hover {
+  margin-top: 8px;
+  margin-bottom: 8px;
+
+  background: #400000;
+}
+
+#clock {
+  margin-top: 4px;
+  margin-bottom: 4px;
+  margin-left: 16px;
+  padding: 0 16px;
+
+  font-size: 19pt;
+
+  background: #200000;
+  color: #ff5555;
+
+  border-radius: 9999px;
+}
