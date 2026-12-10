@@ -1,0 +1,19 @@
+configuration {
+  modes: "drun";
+  font: "Iosevka Nerd Font 19";
+  location: 0;
+
+  show-icons: true;
+
+  terminal: "kitty";
+
+  display-drun: "Apps";
+}
+
+window {
+  border-radius: 16;
+  border: 2px solid;
+  border-color: #ff5555ff;
+
+  background: #100000ff;
+}
