@@ -1,7 +1,7 @@
 # tenchi 🗡️
 tenchi: some project I'm going to make, I'll define it simply as my perspective on what the coreutils should do. "One thing and one thing only.", this project is my first time trying out systems programming btw :3
 
-an extra thing I'm going to talk about is that I will be expanding tenchi, so it's not just coreutils, It would also have things like dotfiles and programming languages maybe, but I'm not very sure if it will happen, but best case scenario is it does happen.
+tenchi isn't just about coreutils now, it will be expanding it's approach to dotfiles, I'll be adding dotfiles very soon.
 
 ## some questions 🤔
 
