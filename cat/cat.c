@@ -1,15 +1,15 @@
 #include <stdio.h>
 
 int main(int argc, char** argv) {
-  if (argc < 2) {
+  if (argc < 2) { /* check if there's atleast one argument */
     fprintf(stderr, "cat: No input arguments!\n");
     return 1;
   }
 
   for (int i = 1; i < argc; ++i) {
-    FILE* out = fopen(argv[i], "rb");
+    FILE* out = fopen(argv[i], "rb"); /* open the argument */
 
-    if (!out) {
+    if (!out) { /* check for errors */
       perror("fopen");
       return 1;
     }
@@ -18,10 +18,10 @@ int main(int argc, char** argv) {
     size_t bt;
 
     while ((bt = fread(buf, 1, sizeof(buf), out)) > 0) {
-      fwrite(buf, 1, bt, stdout);
+      fwrite(buf, 1, bt, stdout); /* output the argument contents */
     }
 
-    fclose(out);
+    fclose(out); /* close the argument file */
   }
 
   return 0;

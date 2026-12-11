@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(int argc, char** argv) {
-  if (argc < 3) {
+  if (argc < 3) { /* check if there's atleast two arguments */
     fprintf(stderr, "cp: too little arguments!\n");
     return 1;
   }
@@ -20,7 +20,7 @@ int main(int argc, char** argv) {
   size_t bt; 
 
   while ((bt = fread(buf, 1, sizeof(buf), in)) > 0) {
-    fwrite(buf, 1, bt, out); /* write the input contents to the output contents until there is nothing to output */
+    fwrite(buf, 1, bt, out); /* write the input contents to the output file until there is nothing left to output */
   }
 
   /* close both the input and output files */

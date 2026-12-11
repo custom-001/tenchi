@@ -4,7 +4,7 @@
 int main(int argc, char** argv) {
   char* dir = (argc == 2) ? argv[1] : ".";
   
-  if (argc > 2) {
+  if (argc > 2) { /* check if there's a maximum of 1 argument */
     fprintf(stderr, "ls: too many arguments!\n");
     return 1;
   }
